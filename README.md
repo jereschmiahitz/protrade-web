@@ -1,15 +1,15 @@
-# proapps-web
+# protrade-web
 
-Marketing websites for ProApps and its apps. One repository, one folder per site.
+The ProTrade marketing website, **protrade.work**. (This repository used to be called proapps-web.)
+The ProApps company site, proapps.work, lives in its own repository, `proapps-site`, on its own Cloudflare account.
 
 | Folder | Website | What it is |
 |---|---|---|
-| `sites/proapps/` | proapps.work | The company site (ProApps LLC and all its apps) |
 | `sites/protrade/` | protrade.work | ProTrade's marketing site: features, pricing, tutorials, support |
-| `shared/` | — | Styles, fonts, logos and pieces both sites use |
+| `shared/` | — | Styles, fonts and the logo (served at `/shared/`) |
 
 The ProTrade app itself lives in a separate repository and runs at app.protrade.work.
-These sites only link to it (Log in, Sign up).
+This site only links to it (Log in, Sign up).
 
 ## Trying a site on your computer
 
@@ -24,26 +24,19 @@ plain HTML, CSS and a little JavaScript.
 ## Deploying (Cloudflare Pages, like the app)
 
 Step by step for protrade.work, incl. moving the domain's DNS to Cloudflare: [docs/hosting-protrade-site.md](docs/hosting-protrade-site.md).
-For proapps.work (incl. info@proapps.work email forwarding): [docs/hosting-proapps-site.md](docs/hosting-proapps-site.md).
 
-One Pages project per site, connected to this repository:
+Pages project connected to this repository (renaming the repository doesn't break it: GitHub forwards the old name):
 
-| Setting | protrade.work | proapps.work |
-|---|---|---|
-| Pages project | `protrade-site` | `proapps-site` |
-| Production branch | `main` | `main` |
-| Build command | `sh scripts/build.sh protrade` | `sh scripts/build.sh proapps` |
-| Build output directory | `dist/protrade` | `dist/proapps` |
-| Root directory | (leave empty: the repository root) | (leave empty) |
-| Build watch paths | `sites/protrade/*`, `shared/*`, `scripts/*` | `sites/proapps/*`, `shared/*`, `scripts/*` |
+| Setting | protrade.work |
+|---|---|
+| Pages project | `protrade-site` |
+| Production branch | `main` |
+| Build command | `sh scripts/build.sh protrade` |
+| Build output directory | `dist/protrade` |
+| Root directory | (leave empty: the repository root) |
+| Build watch paths | `sites/protrade/*`, `shared/*`, `scripts/*` |
 
 `sites/<name>/_headers` sets the security headers (only the site's own files may load) and caching.
-
-## ProApps page
-
-`sites/proapps/index.html`: one dark page (mockup C, 5 Dec): hero, facts, Our apps (ProTrade + TenantPro with its orange logo
-"Coming soon"), About, Contact (info@proapps.work), `404.html`. Uses the ProTrade mark as the logo. Pictures in
-`sites/proapps/img/` are copies of ProTrade's (`desk-home`, `desk-money`, `estimate`, `snow`).
 
 ## ProTrade pages
 
