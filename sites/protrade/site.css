@@ -318,6 +318,31 @@ h2 .soon{font-size:14px;vertical-align:.35em}
 }
 
 /* Motion: quick and light. Everything here switches off when the device asks for less motion. */
+
+/* Drawn app moments (receptionist call, bank review) */
+.mock{width:100%;max-width:360px;background:#fff;border-radius:22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.3);padding:18px;font-size:14px;display:flex;flex-direction:column;gap:10px}
+.mk-head{display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.mk-head span:last-child{margin-left:auto;color:var(--muted);font-size:13px}
+.mk-dot{width:8px;height:8px;border-radius:99px;background:var(--green);flex:none}
+.mk-b{margin:0;padding:10px 13px;border-radius:16px;max-width:86%;line-height:1.4}
+.mk-b.them{background:var(--bg);border-bottom-left-radius:6px}
+.mk-b.me{background:var(--ink);color:#fff;align-self:flex-end;border-bottom-right-radius:6px}
+.mk-card{border:1px solid #bfe7cd;background:var(--green-soft);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.mk-card small{color:var(--green-ink);font-weight:600;font-size:12px}
+.mk-card span{color:var(--muted);font-size:13px}
+.mk-btns{display:flex;gap:8px;margin-top:8px}
+.mk-btns i,.mk-row i{font-style:normal;font-weight:600;font-size:13px;padding:6px 12px;border-radius:99px;background:var(--ink);color:#fff;white-space:nowrap}
+.mk-btns i.o,.mk-row i.o{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.mk-row{display:flex;align-items:center;gap:10px;padding:6px 0}
+.mk-row div{flex:1;min-width:0}
+.mk-row b{display:block}
+.mk-row small{color:var(--muted);font-size:12px}
+.mk-row em{font-style:normal;font-weight:600;white-space:nowrap}
+.mk-row em.in{color:var(--green-ink)}
+.mk-foot{display:flex;align-items:center;gap:8px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a.card{display:flex;flex-direction:column;align-items:flex-start;color:inherit;text-decoration:none}
+a.card .more{display:inline-block;margin-top:auto;padding-top:12px}
+
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s;animation-timing-function:ease}
 nav.top{view-transition-name:topbar}
