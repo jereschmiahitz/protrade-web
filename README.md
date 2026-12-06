@@ -25,7 +25,7 @@ plain HTML, CSS and a little JavaScript.
 
 Step by step for protrade.work, incl. moving the domain's DNS to Cloudflare: [docs/hosting-protrade-site.md](docs/hosting-protrade-site.md).
 
-Pages project connected to this repository (it was linked while this repository was still called proapps-web; Cloudflare tracks it by GitHub's repository id, not its name):
+Pages project connected to this repository (linked when this repository was still called proapps-web):
 
 | Setting | protrade.work |
 |---|---|
