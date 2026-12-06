@@ -136,7 +136,8 @@ footer a:hover{color:var(--ink)}
 .btn.ghost:hover{background:rgba(255,255,255,.18)}
 
 /* Pricing page */
-.phead.center .lead{margin-left:auto;margin-right:auto}
+.phead.center .lead,.phead.center h1,.center .sub,.center .lead{margin-left:auto;margin-right:auto}
+h1,h2,h3{text-wrap:balance}
 .phead.center{padding-bottom:8px}
 .ptop{padding-top:24px}
 .plan .plus{font-size:13px;font-weight:600;color:var(--ink);margin:0 0 4px}
