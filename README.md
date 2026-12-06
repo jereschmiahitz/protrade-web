@@ -1,7 +1,7 @@
 # protrade-web
 
 The ProTrade marketing website, **protrade.work**. (This repository used to be called proapps-web.)
-The ProApps company site, proapps.work, lives in its own repository, `proapps-site`, on its own Cloudflare account.
+The ProApps company site, proapps.work, lives in its own repository, `proapps-web` (a different repository that reused this old name), on its own Cloudflare account.
 
 | Folder | Website | What it is |
 |---|---|---|
@@ -25,7 +25,7 @@ plain HTML, CSS and a little JavaScript.
 
 Step by step for protrade.work, incl. moving the domain's DNS to Cloudflare: [docs/hosting-protrade-site.md](docs/hosting-protrade-site.md).
 
-Pages project connected to this repository (renaming the repository doesn't break it: GitHub forwards the old name):
+Pages project connected to this repository (it was linked while this repository was still called proapps-web; Cloudflare tracks it by GitHub's repository id, not its name):
 
 | Setting | protrade.work |
 |---|---|

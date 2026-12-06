@@ -67,7 +67,7 @@ Have open: **dash.cloudflare.com** (same account as the app) and **Namecheap**.
 ## D. Connect the website (10 min)
 
 1. Cloudflare: **Workers & Pages** → **Create** → **Pages** tab → **Import an existing Git repository**.
-2. **GitHub**. If it asks which repositories Cloudflare may see, add **`jereschmiahitz/protrade-web`** (called proapps-web before 6 Dec)
+2. **GitHub**. If it asks which repositories Cloudflare may see, add **`jereschmiahitz/protrade-web`**
    (keep `protrade` too). Select **protrade-web**, then **Begin setup**:
    - **Project name:** `protrade-site`
    - **Production branch:** `main`
