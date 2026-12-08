@@ -186,6 +186,25 @@ h1,h2,h3{text-wrap:balance}
 .gnext{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
 .gnext h3{margin:0;width:100%;font-size:18px}
 .gnext a{color:var(--green-ink);font-weight:600}
+.gsolo{display:grid;grid-template-columns:1fr 290px;gap:48px;align-items:start;background:var(--bg);border-radius:28px;padding:40px 48px}
+.gsolo .ph{width:290px;position:sticky;top:96px}
+.gsteps ol.glist{counter-reset:gs;gap:22px}
+.glist li{counter-increment:gs;display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start;font-size:18px;line-height:1.6;color:var(--muted);max-width:600px}
+.glist li::before{content:counter(gs);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;font-weight:800;font-size:18px}
+.glist li b{color:var(--ink)}
+.gall-h{font-size:30px;margin:56px 0 8px;text-align:center}.gall-h.first{margin:0 0 24px}
+.gall-p{text-align:center;color:var(--muted);margin:0 0 20px}
+.gtoc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 12px}
+.gtoc a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--ink)}
+.gtoc a:hover{border-color:var(--ink)}
+.garea{padding-top:28px;scroll-margin-top:80px}
+.garea h2{font-size:22px;margin:0 0 12px}
+.glinks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.glinks a{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-radius:18px;background:#fff;padding:16px 18px;transition:border-color .15s,box-shadow .15s}
+.glinks a:hover{border-color:#bfe7cd;box-shadow:0 12px 30px -20px rgba(0,0,0,.25)}
+.glinks b{font-size:16px;line-height:1.3}
+.glinks span{color:var(--muted);font-size:14px;line-height:1.45}
+.glinks small{color:var(--green-ink);font-weight:600;font-size:13px;margin-top:auto;padding-top:4px}
 .gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .gcard{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
 .gcard:hover{box-shadow:0 18px 40px -20px rgba(0,0,0,.25);transform:translateY(-2px)}
@@ -255,6 +274,8 @@ h2 .soon{font-size:14px;vertical-align:.35em}
   .plans{grid-template-columns:repeat(2,1fr);gap:22px 16px}
   .grid{grid-template-columns:repeat(2,1fr)}
   .gcards{grid-template-columns:repeat(2,1fr)}
+  .glinks{grid-template-columns:repeat(2,1fr)}
+  .gsolo{grid-template-columns:1fr 240px;gap:32px;padding:28px}.gsolo .ph{width:240px}
   .tgrid{grid-template-columns:repeat(2,1fr)}
   .ddp{grid-template-columns:repeat(2,1fr);left:-120px;width:min(520px,94vw)}
   .gstep{grid-template-columns:1fr 240px;gap:32px;padding:28px}
@@ -296,6 +317,9 @@ h2 .soon{font-size:14px;vertical-align:.35em}
   .grid{grid-template-columns:1fr}
   .addons{grid-template-columns:1fr}
   .gcards{grid-template-columns:1fr}
+  .glinks{grid-template-columns:1fr}
+  .gsolo{grid-template-columns:1fr;padding:24px;gap:26px}.gsolo .ph{width:230px;justify-self:center;position:static}
+  .glist li{font-size:17px}.gall-h{font-size:24px}
   .gstep{grid-template-columns:1fr;padding:24px;gap:22px}
   .gstep .ph{width:230px;justify-self:center}
   .gstep h2{font-size:24px}.gstep p{font-size:17px}
