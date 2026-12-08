@@ -245,7 +245,8 @@
       var q = gq.value, ws = words(q), on = ws.length > 0, n = 0, deep = false;
       var match = function (a, ar, inSteps) {
         var e = inSteps && data && data.find(function (x) { return x.u === a.getAttribute('href'); });
-        var f = ' ' + norm(a.textContent + ' ' + ar.querySelector('h2').textContent + (e ? ' ' + e.x : ''));
+        var g = a.parentNode.previousElementSibling, sub = g && g.tagName === 'H3' ? ' ' + g.textContent : '';
+        var f = ' ' + norm(a.textContent + ' ' + ar.querySelector('h2').textContent + sub + (e ? ' ' + e.x : ''));
         return ws.every(function (w) { return has(f, w); });
       };
       extra.forEach(function (el) { el.classList.toggle('gx', on); });
@@ -261,6 +262,10 @@
       areas.forEach(function (ar) {
         var any = ar.querySelectorAll('.glinks > a:not(.gx)').length;
         ar.classList.toggle('gx', !any); n += any;
+        ar.querySelectorAll('h3').forEach(function (h) {     // a sub-group's heading goes when none of its guides match
+          var l = h.nextElementSibling;
+          h.classList.toggle('gx', !!(l && l.classList.contains('glinks') && !l.querySelector('a:not(.gx)')));
+        });
       });
       deepNote.hidden = !(on && deep && n);
       none.hidden = !on || n > 0;
