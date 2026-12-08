@@ -392,3 +392,37 @@ html{scroll-behavior:smooth}
 .tfacts li::before{content:"✓";color:var(--green);font-weight:700;margin-right:8px}
 @media (max-width:1020px){.tsteps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.tsteps{grid-template-columns:1fr}.trial .center{text-align:left}.trial .sub{margin-left:0}.tfacts{flex-direction:column;justify-content:flex-start}.trial .btn{width:100%;text-align:center}}
+
+/* Refer a business (terms from the app: scripts/app-edits/referral.js + Terms "Referral program") */
+.refer{background:var(--bg)}
+.rbox{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.refer .sub{margin:0}
+.rsteps{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:18px}
+.rsteps li{display:flex;gap:16px;align-items:flex-start}
+.rsteps b{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--green-soft);color:var(--green-ink);font-size:16px}
+.rsteps h3{margin:4px 0 4px;font-size:18px}
+.rsteps p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.rfacts{justify-content:flex-start;margin:28px 0 0;gap:10px 24px}
+.refer .fine{margin-top:18px;line-height:1.5}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 24px 60px -30px rgba(17,17,20,.25);display:grid;gap:16px}
+.rc-top{display:flex;gap:12px;align-items:center}
+.rc-top strong{display:block;font-size:18px}.rc-top small{color:var(--muted);font-size:14px}
+.rc-ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--green-soft);font-size:22px}
+.rc-link{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--bg);border-radius:14px;padding:12px 14px;font-size:14px;font-weight:500}
+.rc-link span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc-link em,.rc-btns span{font-style:normal;font-weight:600;font-size:14px}
+.rc-link em{color:var(--green-ink)}
+.rc-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rc-btns span{text-align:center;padding:11px;border-radius:12px;background:var(--ink);color:#fff}
+.rc-btns span+span{background:var(--bg);color:var(--ink)}
+.rc-row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.rc-row span{color:var(--muted)}
+.rc-meter i{display:block;height:8px;border-radius:99px;background:var(--bg);overflow:hidden}
+.rc-meter u{display:block;height:100%;background:var(--green);border-radius:99px}
+.rc-list{display:grid;border-top:1px solid var(--line)}
+.rc-list div{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:500}
+.rc-list div:last-child{border-bottom:0;padding-bottom:0}
+.rc-list em{font-style:normal;color:var(--muted);font-size:13px;text-align:right}
+.rc-list em.ok{color:var(--green-ink);font-weight:600}
+@media (max-width:1020px){.rbox{grid-template-columns:1fr;gap:40px}.rcard{max-width:480px}}
+@media (max-width:760px){.rfacts{flex-direction:column}.rcard{padding:20px}}
+.refer.rw{background:#fff}
