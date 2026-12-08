@@ -20,3 +20,5 @@
   Cache-Control: public, max-age=0, must-revalidate
 /shared/base.css
   Cache-Control: public, max-age=0, must-revalidate
+/search-index.json
+  Cache-Control: public, max-age=0, must-revalidate
