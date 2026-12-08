@@ -468,3 +468,4 @@ html.srch-open{overflow:hidden}
   nav.top .btn.sm{padding:0 12px;font-size:14px}
 }
 @media (min-width:761px) and (max-width:830px){.links{gap:10px}nav.top .wrap{gap:6px}.logo{margin-right:2px}}
+@media (min-width:761px) and (max-width:790px){.links{gap:8px;font-size:13.5px}}
