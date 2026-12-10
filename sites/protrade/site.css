@@ -392,3 +392,12 @@ html{scroll-behavior:smooth}
 .tfacts li::before{content:"✓";color:var(--green);font-weight:700;margin-right:8px}
 @media (max-width:1020px){.tsteps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.tsteps{grid-template-columns:1fr}.trial .center{text-align:left}.trial .sub{margin-left:0}.tfacts{flex-direction:column;justify-content:flex-start}.trial .btn{width:100%;text-align:center}}
+/* Bring your own AI (home + features) */
+.ownai{background:#fff;border-top:1px solid var(--line)}
+.ownai .row{margin-top:0}
+.ownai .shot,#ownai .shot{background:linear-gradient(160deg,var(--green-soft),var(--bg) 70%)}
+.ailogos{list-style:none;padding:0;margin:22px 0 4px;display:flex;flex-wrap:wrap;gap:10px}
+.ailogos li{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 14px 9px 11px;font-weight:600;font-size:15px;box-shadow:0 6px 16px -12px rgba(0,0,0,.25)}
+.ailogos img{width:26px;height:26px;flex:none}
+.mk-ai{width:20px;height:20px;flex:none}
+@media (max-width:760px){.ailogos{gap:8px}.ailogos li{padding:7px 12px 7px 9px;font-size:14px}.ailogos img{width:22px;height:22px}}
