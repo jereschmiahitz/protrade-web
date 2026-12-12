@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing · {{NAME}}</title>
+<meta name="description" content="{{NAME}} plans for independent landlords. Every plan has every feature.">
+<link rel="canonical" href="https://{{DOMAIN}}/pricing">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pricing · {{NAME}}">
+<meta property="og:description" content="{{NAME}} plans for independent landlords. Every plan has every feature.">
+<meta property="og:url" content="https://{{DOMAIN}}/pricing">
+<meta name="theme-color" content="#FF6D00">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/shared/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="logo" href="/" aria-label="{{NAME}} home"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <div class="links" id="menu">
+    <a href="/features">Features</a>
+    <a href="/tenants">For tenants</a>
+    <a href="/pricing">Pricing</a>
+    <a href="mailto:support@proapps.work">Support</a>
+    <a href="https://proapps.work">More Apps</a>
+    <a class="menu-only" href="{{APP_URL}}">Log in</a>
+  </div>
+  <span class="sp"></span>
+  <a class="btn sm out hide-phone" href="{{APP_URL}}">Log in</a>
+  <a class="btn sm brand" href="{{APP_URL}}">Get started</a>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</div></nav>
+
+<main id="main">
+<header class="phead center"><div class="wrap">
+  <div class="kick">Pricing</div>
+  <h1>Pay for the units you have</h1>
+  <p class="lead">Every plan has every feature. Pick the one that fits how many units you rent out.</p>
+  <p class="draftnote">{{PRICING_NOTE}}</p>
+</div></header>
+<section class="pricing tightp"><div class="wrap">
+  <div class="plans three">
+    <div class="plan"><h3>{{PLAN1_NAME}}</h3><div class="amt"><b>{{PLAN1_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN1_FOR}}</p>
+      <ul><li>Up to {{PLAN1_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn out" href="{{APP_URL}}">Get started</a></div>
+    <div class="plan pop"><span class="badge">Most popular</span><h3>{{PLAN2_NAME}}</h3><div class="amt"><b>{{PLAN2_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN2_FOR}}</p>
+      <ul><li>Up to {{PLAN2_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn brand" href="{{APP_URL}}">Get started</a></div>
+    <div class="plan"><h3>{{PLAN3_NAME}}</h3><div class="amt"><b>{{PLAN3_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN3_FOR}}</p>
+      <ul><li>Up to {{PLAN3_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn out" href="{{APP_URL}}">Get started</a></div>
+  </div>
+</div></section>
+<section class="extras"><div class="wrap">
+  <div class="center"><div class="kick">Every plan includes</div><h2>No features held back</h2></div>
+  <div class="grid"><div class="card"><div class="ic" aria-hidden="true">🏠</div><h3>Properties &amp; leases</h3><p>Units, tenants and lease dates in one place.</p></div><div class="card"><div class="ic" aria-hidden="true">💳</div><h3>Rent &amp; autopay</h3><p>Online rent payments, with autopay for tenants who want it.</p></div><div class="card"><div class="ic" aria-hidden="true">🔧</div><h3>Repairs</h3><p>Requests with photos, and messages in one thread.</p></div><div class="card"><div class="ic" aria-hidden="true">🧾</div><h3>Expenses &amp; taxes</h3><p>Receipt photos and tax-ready reports per property.</p></div><div class="card"><div class="ic" aria-hidden="true">🔑</div><h3>Tenant portal</h3><p>Pay, see the lease, ask for repairs, message you.</p></div><div class="card"><div class="ic" aria-hidden="true">🔔</div><h3>Reminders &amp; receipts</h3><p>Sent for you, every month.</p></div><div class="card"><div class="ic" aria-hidden="true">📱</div><h3>Phone and computer</h3><p>The same account everywhere.</p></div><div class="card"><div class="ic" aria-hidden="true">📶</div><h3>Works offline</h3><p>Syncs when you're back online.</p></div></div>
+</div></section>
+<section id="faq"><div class="wrap">
+  <div class="center"><div class="kick">Questions</div><h2>Good to know</h2></div>
+  <div class="faq"><details><summary>Do my tenants pay to use the portal?</summary><p>{{FAQ_TENANT_COST}}</p></details><details><summary>What counts as a unit?</summary><p>Each place you rent out to its own tenant: a house, one side of a duplex, an apartment or a room.</p></details><details><summary>Can I change plans later?</summary><p>{{FAQ_CHANGE_PLAN}}</p></details><details><summary>Do I need a computer?</summary><p>No. {{NAME}} works on any phone, tablet or computer.</p></details><details><summary>Who makes {{NAME}}?</summary><p>ProApps LLC, the company behind ProTrade. Questions: <a class="more" href="mailto:support@proapps.work">support@proapps.work</a>.</p></details></div>
+</div></section>
+<section class="last"><div class="wrap"><div class="cta">
+  <div><h2>Ready when you are.</h2><p>Works on any phone, tablet or computer.</p></div>
+  <a class="btn brand" href="{{APP_URL}}">Get started</a>
+</div></div>
+  <p class="family"><a class="logo small" href="https://protrade.work/"><span class="mark"><img src="/shared/img/logo-mark.svg" alt=""></span></a>From ProApps, the makers of <a href="https://protrade.work/"><b>ProTrade</b></a>, the app for trade contractors.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo small" href="/"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <a href="/features">Features</a><a href="/tenants">For tenants</a><a href="/pricing">Pricing</a><a href="mailto:support@proapps.work">Support</a>
+  <a href="https://app.protrade.work/terms.html">Terms</a><a href="https://app.protrade.work/privacy.html">Privacy</a>
+  <span class="sp"></span><a class="more-apps" href="https://proapps.work">More apps from ProApps ↗</a><span>© 2026 <a href="https://proapps.work">ProApps LLC</a></span>
+</div></footer>
+</body>
+</html>

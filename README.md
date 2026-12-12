@@ -71,7 +71,10 @@ APP_URL=…           # where Get started / Log in go (an email to ProApps until
 
 `scripts/build.sh` swaps every `{{NAME}}`, `{{DOMAIN}}` and `{{APP_URL}}` in the pages for those values (only for sites
 that have a `site.conf`; protrade.work has none). Write `{{NAME}}` in new pages instead of the name.
-The app has no screenshots yet, so the pictures are drawn in HTML (`.mock`, `.dash`); swap in real app screens later.
+Pages: `index.html`, `features.html` (`/features`), `tenants.html` (`/tenants`), `pricing.html` (`/pricing`), `404.html`; the menu and
+footer are copied into each. **Pricing is placeholders** (`PLAN1_NAME`…`PLAN3_UNITS`, `PRICING_NOTE`, `FAQ_*` in `site.conf`).
+The app has no screenshots yet: `img/desk-home.webp` and `img/portal.webp` are drawn stand-ins (sample landlord "Lakeview
+Rentals"), and `.mock` cards are drawn in HTML. Swap in real app screenshots before launch.
 Try it: `sh scripts/build.sh tenantpro && python3 -m http.server -d dist/tenantpro 8080`.
 When it goes live: a new Cloudflare Pages project, build `sh scripts/build.sh tenantpro`, output `dist/tenantpro`,
 watch paths `sites/tenantpro/*`, `shared/*`, `scripts/*`.

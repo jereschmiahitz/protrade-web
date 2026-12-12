@@ -13,7 +13,7 @@ find "dist/$site" -name .gitkeep -delete
 # A site may keep its name and addresses in sites/<name>/site.conf (KEY=value lines). Each {{KEY}} in the site's
 # pages, styles, scripts and text files is replaced with its value, so a name lives in one place.
 if [ -f "dist/$site/site.conf" ]; then
-  grep -E '^[A-Z_]+=' "dist/$site/site.conf" | while IFS='=' read -r k v; do
+  grep -E '^[A-Z0-9_]+=' "dist/$site/site.conf" | while IFS='=' read -r k v; do
     v=$(printf '%s' "$v" | sed 's/[&|\\]/\\&/g')
     find "dist/$site" -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.txt' -o -name '*.xml' -o -name '_headers' -o -name '*.webmanifest' \) \
       -exec sed -i.bak "s|{{$k}}|$v|g" {} +
