@@ -6,6 +6,7 @@ The ProApps company site, proapps.work, lives in its own repository, `proapps-we
 | Folder | Website | What it is |
 |---|---|---|
 | `sites/protrade/` | protrade.work | ProTrade's marketing site: features, pricing, tutorials, support |
+| `sites/tenantpro/` | (no domain yet) | TenantPro's website, **draft**: not on Cloudflare yet, goes live when the app launches |
 | `shared/` | — | Styles, fonts and the logo (served at `/shared/`) |
 
 The ProTrade app itself lives in a separate repository and runs at app.protrade.work.
@@ -56,3 +57,21 @@ Prices and plan contents come from the app (its CLAUDE.md and `PLANS`); update e
 - messages (phone) shows the chat list.
 - `img/guides/<guide>-<step>.webp`: one phone screenshot per guide step, taken by walking through the step in the demo.
 Take new ones whenever those app screens change.
+
+## TenantPro site (draft)
+
+`sites/tenantpro/` uses the protrade.work look with TenantPro's orange (#FF6D00) where ProTrade uses black and green.
+The app's name and addresses live in **one place**, `sites/tenantpro/site.conf`:
+
+```
+NAME=TenantPro      # rename the app here (e.g. ProUnits) and rebuild
+DOMAIN=…            # the site's address once the domain is bought
+APP_URL=…           # where Get started / Log in go (an email to ProApps until the app has an address)
+```
+
+`scripts/build.sh` swaps every `{{NAME}}`, `{{DOMAIN}}` and `{{APP_URL}}` in the pages for those values (only for sites
+that have a `site.conf`; protrade.work has none). Write `{{NAME}}` in new pages instead of the name.
+The app has no screenshots yet, so the pictures are drawn in HTML (`.mock`, `.dash`); swap in real app screens later.
+Try it: `sh scripts/build.sh tenantpro && python3 -m http.server -d dist/tenantpro 8080`.
+When it goes live: a new Cloudflare Pages project, build `sh scripts/build.sh tenantpro`, output `dist/tenantpro`,
+watch paths `sites/tenantpro/*`, `shared/*`, `scripts/*`.
