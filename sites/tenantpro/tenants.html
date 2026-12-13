@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For tenants · {{NAME}}</title>
+<meta name="description" content="Your landlord uses {{NAME}}: pay rent online or with autopay, ask for repairs with photos, see your lease and message your landlord.">
+<link rel="canonical" href="https://{{DOMAIN}}/tenants">
+<meta property="og:type" content="website">
+<meta property="og:title" content="For tenants · {{NAME}}">
+<meta property="og:description" content="Your landlord uses {{NAME}}: pay rent online or with autopay, ask for repairs with photos, see your lease and message your landlord.">
+<meta property="og:url" content="https://{{DOMAIN}}/tenants">
+<meta name="theme-color" content="#FF6D00">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/shared/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="logo" href="/" aria-label="{{NAME}} home"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <div class="links" id="menu">
+    <a href="/features">Features</a>
+    <a href="/tenants">For tenants</a>
+    <a href="/pricing">Pricing</a>
+    <a href="mailto:support@proapps.work">Support</a>
+    <a href="https://proapps.work">More Apps</a>
+    <a class="menu-only" href="{{APP_URL}}">Log in</a>
+  </div>
+  <span class="sp"></span>
+  <a class="btn sm out hide-phone" href="{{APP_URL}}">Log in</a>
+  <a class="btn sm brand" href="{{APP_URL}}">Get started</a>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</div></nav>
+
+<main id="main">
+<header class="phead center"><div class="wrap">
+  <div class="kick">For tenants</div>
+  <h1>Renting from a landlord who uses {{NAME}}?</h1>
+  <p class="lead">You get a portal of your own: pay rent, get things fixed and keep your lease handy, without phone tag.</p>
+</div></header>
+<section class="frows"><div class="wrap">
+<div class="row flip" id="pay"><div class="shot"><div class="ph"><img src="/img/portal.webp" alt="A tenant's portal: rent due, Pay rent and autopay" width="600" height="1298" loading="lazy"></div></div><div><div class="kick">Rent</div><h2>Pay rent in a few taps</h2><p class="sub">Pay online when rent is due, or turn on autopay and stop thinking about it. A receipt comes the moment you pay.</p><ul class="ticks"><li>Pay rent online</li><li>Autopay if you want it</li><li>A receipt for every payment</li><li>Reminders before rent is due</li></ul></div></div>
+<div class="row" id="fix"><div><div class="kick">Repairs</div><h2>Something broken? Show, don't tell</h2><p class="sub">Send a repair request with photos so your landlord sees the problem before they come. Follow it from new to done, and talk about it in one thread.</p><ul class="ticks"><li>Repair requests with photos</li><li>See when it's scheduled and done</li><li>All the messages in one place</li></ul></div><div class="shot"><div class="mock" aria-hidden="true"><div class="mk-head"><span class="mk-dot"></span><b>Repair request</b><span>Maple St · Unit 1</span></div>
+        <p class="mk-b them">The kitchen faucet keeps dripping, even when it's off all the way.</p>
+        <div class="mk-ph"><span></span><span></span></div>
+        <p class="mk-b me">Thanks Jordan. I'll come by Thursday after 4 to swap the cartridge.</p>
+        <div class="mk-btns"><i class="b">Mark done</i><i class="o">Add a note</i></div></div></div></div>
+</div></section>
+<section class="extras"><div class="wrap">
+  <div class="center"><div class="kick">How to join</div><h2>Your landlord invites you</h2>
+    <p class="sub" style="margin:0 auto">Tenants don't sign up on their own. Your landlord adds you to your unit and sends you an invite to the portal.</p></div>
+  <ol class="tsteps">
+    <li><b aria-hidden="true">1</b><h3>Get the invite</h3><p>Your landlord sends it from {{NAME}}.</p></li>
+    <li><b aria-hidden="true">2</b><h3>Log in</h3><p>Open the portal on your phone or computer.</p></li>
+    <li><b aria-hidden="true">3</b><h3>Pay or set up autopay</h3><p>Rent is ready to pay when it's due.</p></li>
+    <li><b aria-hidden="true">4</b><h3>Ask for repairs</h3><p>Add photos, and follow it until it's fixed.</p></li>
+  </ol>
+  <p class="note">Questions about your rent or lease? Ask your landlord. Trouble logging in? Write to <a class="more" href="mailto:support@proapps.work">support@proapps.work</a>.</p>
+</div></section>
+<section class="last"><div class="wrap"><div class="cta">
+  <div><h2>Are you the landlord?</h2><p>See what {{NAME}} does for the people who own the rentals.</p></div>
+  <a class="btn brand" href="/features">See features</a>
+</div></div>
+  <p class="family"><a class="logo small" href="https://protrade.work/"><span class="mark"><img src="/shared/img/logo-mark.svg" alt=""></span></a>From ProApps, the makers of <a href="https://protrade.work/"><b>ProTrade</b></a>, the app for trade contractors.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo small" href="/"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <a href="/features">Features</a><a href="/tenants">For tenants</a><a href="/pricing">Pricing</a><a href="mailto:support@proapps.work">Support</a>
+  <a href="https://app.protrade.work/terms.html">Terms</a><a href="https://app.protrade.work/privacy.html">Privacy</a>
+  <span class="sp"></span><a class="more-apps" href="https://proapps.work">More apps from ProApps ↗</a><span>© 2026 <a href="https://proapps.work">ProApps LLC</a></span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Features · {{NAME}}</title>
+<meta name="description" content="Properties, leases, online rent and autopay, repairs with photos, receipt-photo expenses, tax reports per property and a tenant portal.">
+<link rel="canonical" href="https://{{DOMAIN}}/features">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Features · {{NAME}}">
+<meta property="og:description" content="Properties, leases, online rent and autopay, repairs with photos, receipt-photo expenses, tax reports per property and a tenant portal.">
+<meta property="og:url" content="https://{{DOMAIN}}/features">
+<meta name="theme-color" content="#FF6D00">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/shared/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="logo" href="/" aria-label="{{NAME}} home"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <div class="links" id="menu">
+    <a href="/features">Features</a>
+    <a href="/tenants">For tenants</a>
+    <a href="/pricing">Pricing</a>
+    <a href="mailto:support@proapps.work">Support</a>
+    <a href="https://proapps.work">More Apps</a>
+    <a class="menu-only" href="{{APP_URL}}">Log in</a>
+  </div>
+  <span class="sp"></span>
+  <a class="btn sm out hide-phone" href="{{APP_URL}}">Log in</a>
+  <a class="btn sm brand" href="{{APP_URL}}">Get started</a>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</div></nav>
+
+<main id="main">
+<header class="phead center"><div class="wrap">
+  <div class="kick">Features</div>
+  <h1>Everything your rentals need, in one app</h1>
+  <p class="lead">From the lease to the tax report. Built for independent landlords and the people who rent from them.</p>
+  <nav class="jump" aria-label="On this page"><a href="#units">Properties &amp; leases</a><a href="#rent">Rent &amp; autopay</a><a href="#repairs">Repairs</a><a href="#taxes">Expenses &amp; taxes</a><a href="#portal">Tenant portal</a><a href="#reminders">Reminders &amp; receipts</a></nav>
+</div></header>
+<section class="frows"><div class="wrap">
+<div class="row" id="units"><div><div class="kick">Properties &amp; leases</div><h2>Every property, unit and lease in one place</h2><p class="sub">Add your properties and their units, who lives in each one and when their lease starts and ends. Everything about a unit is one tap away, on your phone or your computer.</p><ul class="ticks"><li>Properties, units and tenants</li><li>Lease dates and terms on each unit</li><li>Leases ending soon, so renewals aren't a surprise</li><li>The same account on phone and computer</li></ul></div><div class="shot"><div class="mock" aria-hidden="true"><div class="mk-head"><b>Oak Ave duplex</b><span>2 units</span></div>
+        <div class="mk-row"><div><b>Upstairs</b><small>Sam Ortiz · lease Sep 1 – Aug 31</small></div><span class="mk-pill ok">Leased</span></div>
+        <div class="mk-row"><div><b>Downstairs</b><small>Dana Kim · lease Jun 1 – May 31</small></div><span class="mk-pill ok">Leased</span></div>
+        <div class="mk-card"><small>Lease ending soon</small><b>Downstairs · Dana Kim</b><span>Ends May 31</span><div class="mk-btns"><i class="b">Renew</i><i class="o">Open lease</i></div></div></div></div></div>
+<div class="row flip" id="rent"><div class="shot wide"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>{{NAME}}</span></div><img src="/img/desk-home.webp" alt="The {{NAME}} home screen with each unit's rent status" width="1440" height="900" loading="lazy"></div></div><div><div class="kick">Rent &amp; autopay</div><h2>Rent that shows up on its own</h2><p class="sub">Tenants pay online, or turn on autopay so rent goes out on time every month. You see who has paid and who hasn't, unit by unit.</p><ul class="ticks"><li>Online rent payments</li><li>Autopay for tenants who want it</li><li>Paid, due and late at a glance</li><li>A receipt for every payment</li></ul></div></div>
+<div class="row" id="repairs"><div><div class="kick">Repairs</div><h2>Repairs, without the phone tag</h2><p class="sub">Tenants send a repair request with photos from their portal. You see what's wrong before you go, keep the conversation in one thread and mark it done.</p><ul class="ticks"><li>Requests with photos</li><li>Messages about the repair in one place</li><li>New, scheduled, waiting on parts, done</li><li>Every unit's repair history</li></ul></div><div class="shot"><div class="mock" aria-hidden="true"><div class="mk-head"><span class="mk-dot"></span><b>Repair request</b><span>Maple St · Unit 1</span></div>
+        <p class="mk-b them">The kitchen faucet keeps dripping, even when it's off all the way.</p>
+        <div class="mk-ph"><span></span><span></span></div>
+        <p class="mk-b me">Thanks Jordan. I'll come by Thursday after 4 to swap the cartridge.</p>
+        <div class="mk-btns"><i class="b">Mark done</i><i class="o">Add a note</i></div></div></div></div>
+<div class="row flip" id="taxes"><div class="shot"><div class="mock" aria-hidden="true"><div class="mk-head"><b>Maple St · this year</b><span>Report</span></div>
+        <div class="mk-row"><div><b>Rent collected</b><small>2 units</small></div><em class="in">+$33,300</em></div>
+        <div class="mk-row"><div><b>Repairs</b><small>6 receipts</small></div><em>−$1,912</em></div>
+        <div class="mk-row"><div><b>Insurance</b><small>1 receipt</small></div><em>−$1,140</em></div>
+        <div class="mk-row"><div><b>Property tax</b><small>2 receipts</small></div><em>−$3,280</em></div>
+        <div class="mk-btns"><i class="b">Download report</i><i class="o">Add a receipt</i></div></div></div><div><div class="kick">Expenses &amp; taxes</div><h2>Tax time, already sorted</h2><p class="sub">Snap a photo of a receipt and the expense is saved to the right property. When it's time to file, there's a report for each property ready for you or your accountant.</p><ul class="ticks"><li>Expenses from receipt photos</li><li>Income and costs per property</li><li>Tax-ready reports</li></ul></div></div>
+<div class="row" id="portal"><div><div class="kick">Tenant portal</div><h2>A portal your tenants will actually use</h2><p class="sub">Each tenant gets their own portal. They pay rent, see their lease, send repair requests with photos and message you, all without calling.</p><ul class="ticks"><li>Pay rent or turn on autopay</li><li>Their lease, always there</li><li>Repairs and messages in one place</li></ul></div><div class="shot"><div class="ph"><img src="/img/portal.webp" alt="A tenant's portal in {{NAME}}: rent due, Pay rent, autopay and repairs" width="600" height="1298" loading="lazy"></div></div></div>
+<div class="row flip" id="reminders"><div class="shot"><div class="mock" aria-hidden="true"><div class="mk-head"><b>Sent this week</b><span>Automatic</span></div>
+        <div class="mk-row"><div><b>Rent reminder</b><small>Sam Ortiz · due in 3 days</small></div><span class="mk-pill">Sent</span></div>
+        <div class="mk-row"><div><b>Receipt · $1,450</b><small>Priya Shah · autopay</small></div><span class="mk-pill ok">Sent</span></div>
+        <div class="mk-row"><div><b>Receipt · $1,325</b><small>Jordan Lee · paid online</small></div><span class="mk-pill ok">Sent</span></div>
+        <div class="mk-foot"><span class="mk-dot"></span>Nothing for you to send</div></div></div><div><div class="kick">Reminders &amp; receipts</div><h2>The reminders go out for you</h2><p class="sub">{{NAME}} reminds tenants before rent is due and sends a receipt the moment they pay. You stop keeping track in your head.</p><ul class="ticks"><li>Rent reminders before the due date</li><li>A receipt for every payment</li><li>Works on a weak signal, and syncs later</li></ul></div></div>
+</div></section>
+<section class="extras"><div class="wrap">
+  <div class="center"><div class="kick">Also included</div><h2>Made for how landlords really work</h2></div>
+  <div class="grid"><div class="card"><div class="ic" aria-hidden="true">📱</div><h3>Phone, tablet and computer</h3><p>The same account everywhere.</p></div><div class="card"><div class="ic" aria-hidden="true">📶</div><h3>Works with a weak signal</h3><p>Keep working without a connection. It syncs when you're back online.</p></div><div class="card"><div class="ic" aria-hidden="true">🔔</div><h3>Automatic reminders</h3><p>Rent reminders and receipts go out without you.</p></div><div class="card"><div class="ic" aria-hidden="true">🏢</div><h3>From ProApps</h3><p>The team behind ProTrade, the app trade contractors run their business on.</p></div></div>
+</div></section>
+<section class="last"><div class="wrap"><div class="cta">
+  <div><h2>Less landlord paperwork, starting this month.</h2><p>Works on any phone, tablet or computer.</p></div>
+  <a class="btn brand" href="{{APP_URL}}">Get started</a>
+</div></div>
+  <p class="family"><a class="logo small" href="https://protrade.work/"><span class="mark"><img src="/shared/img/logo-mark.svg" alt=""></span></a>From ProApps, the makers of <a href="https://protrade.work/"><b>ProTrade</b></a>, the app for trade contractors.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo small" href="/"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <a href="/features">Features</a><a href="/tenants">For tenants</a><a href="/pricing">Pricing</a><a href="mailto:support@proapps.work">Support</a>
+  <a href="https://app.protrade.work/terms.html">Terms</a><a href="https://app.protrade.work/privacy.html">Privacy</a>
+  <span class="sp"></span><a class="more-apps" href="https://proapps.work">More apps from ProApps ↗</a><span>© 2026 <a href="https://proapps.work">ProApps LLC</a></span>
+</div></footer>
+</body>
+</html>

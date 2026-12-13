@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{NAME}} · Rent, repairs and leases for landlords</title>
+<meta name="description" content="Rent, repairs, leases and tax reports for landlords, plus a portal for tenants, all in one app. From ProApps, the makers of ProTrade.">
+<link rel="canonical" href="https://{{DOMAIN}}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{NAME}} · Rent, repairs and leases for landlords">
+<meta property="og:description" content="Rent, repairs, leases and tax reports for landlords, plus a portal for tenants, all in one app. From ProApps, the makers of ProTrade.">
+<meta property="og:url" content="https://{{DOMAIN}}/">
+<meta name="theme-color" content="#FF6D00">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/shared/fonts/inter-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="logo" href="/" aria-label="{{NAME}} home"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <div class="links" id="menu">
+    <a href="/features">Features</a>
+    <a href="/tenants">For tenants</a>
+    <a href="/pricing">Pricing</a>
+    <a href="mailto:support@proapps.work">Support</a>
+    <a href="https://proapps.work">More Apps</a>
+    <a class="menu-only" href="{{APP_URL}}">Log in</a>
+  </div>
+  <span class="sp"></span>
+  <a class="btn sm out hide-phone" href="{{APP_URL}}">Log in</a>
+  <a class="btn sm brand" href="{{APP_URL}}">Get started</a>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</div></nav>
+
+<main id="main">
+<header class="hero"><div class="wrap">
+  <div class="hero-text">
+    <span class="pill"><i></i>New from ProApps, the makers of ProTrade</span>
+    <h1>Your rentals, <em>all in one app.</em></h1>
+    <p class="lead">Rent, repairs, leases and tax reports for landlords, plus a portal for tenants. Run it from your phone or your computer.</p>
+    <div class="ctas"><a class="btn brand" href="{{APP_URL}}">Get started</a><a class="btn out" href="/features">See what it does</a></div>
+    <p class="fine">Made for independent landlords<br>Works on your phone, tablet and computer, even offline</p>
+  </div>
+  <div class="devices" aria-hidden="true">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>{{NAME}}</span></div><img src="/img/desk-home.webp" alt="" width="1440" height="900" fetchpriority="high"></div>
+    <div class="ph hp"><img src="/img/portal.webp" alt="" width="600" height="1298" ></div>
+    <div class="toast t1"><i class="rent">$</i><div><b>Rent paid · $1,450</b><small>Maple St · Unit 2 · autopay</small></div></div>
+    <div class="toast t2"><i class="fix">🔧</i><div><b>New repair request</b><small>Kitchen faucet drips · 2 photos</small></div></div>
+  </div>
+</div></header>
+
+<div class="trades"><div class="wrap"><span>Made for</span>
+  <span class="t">Single-family rentals</span><span class="t">Duplexes</span><span class="t">Small apartment buildings</span><span class="t">Rooms for rent</span><span class="t">Their tenants</span>
+</div></div>
+
+<section id="features" class="features"><div class="wrap">
+  <div class="kick">Features</div>
+  <h2>Everything your rentals need, nothing they don't</h2>
+  <p class="sub">{{NAME}} replaces the rent spreadsheet, the shoebox of receipts and the text threads about leaky faucets. <a class="more" href="/features">See every feature →</a></p>
+  <div class="feat">
+    <div class="tabs" role="tablist" aria-label="Features">
+      <button role="tab" id="t-units" aria-controls="p-units" aria-selected="true">Properties &amp; leases<small>Units, tenants, lease dates</small></button>
+      <button role="tab" id="t-rent" aria-controls="p-rent" aria-selected="false" tabindex="-1">Rent &amp; autopay<small>Collected online, on time</small></button>
+      <button role="tab" id="t-fix" aria-controls="p-fix" aria-selected="false" tabindex="-1">Repairs<small>Requests with photos</small></button>
+      <button role="tab" id="t-tax" aria-controls="p-tax" aria-selected="false" tabindex="-1">Expenses &amp; taxes<small>Receipt photos, reports</small></button>
+      <button role="tab" id="t-portal" aria-controls="p-portal" aria-selected="false" tabindex="-1">Tenant portal<small>Pay, ask, message</small></button>
+      <button role="tab" id="t-rem" aria-controls="p-rem" aria-selected="false" tabindex="-1">Reminders &amp; receipts<small>Sent for you</small></button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-units" aria-labelledby="t-units">
+      <div><h3>Every property, unit and lease in one place.</h3>
+        <p>Add your properties and their units, who lives in each one and when their lease starts and ends. Everything about a unit is one tap away.</p>
+        <ul class="ticks"><li>Properties, units and tenants</li><li>Lease dates and terms on each unit</li><li>The whole picture on your phone or computer</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><b>Oak Ave duplex</b><span>2 units</span></div>
+        <div class="mk-row"><div><b>Upstairs</b><small>Sam Ortiz · lease Sep 1 – Aug 31</small></div><span class="mk-pill ok">Leased</span></div>
+        <div class="mk-row"><div><b>Downstairs</b><small>Dana Kim · lease Jun 1 – May 31</small></div><span class="mk-pill ok">Leased</span></div>
+        <div class="mk-card"><small>Lease ending soon</small><b>Downstairs · Dana Kim</b><span>Ends May 31</span><div class="mk-btns"><i class="b">Renew</i><i class="o">Open lease</i></div></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-rent" aria-labelledby="t-rent" hidden>
+      <div><h3>Rent that shows up on its own.</h3>
+        <p>Tenants pay online, or turn on autopay so rent goes out on time every month. You see who has paid and who hasn't at a glance.</p>
+        <ul class="ticks"><li>Online rent payments</li><li>Autopay for tenants who want it</li><li>Paid, due and late, unit by unit</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><b>Rent · this month</b><span>8 of 10 paid</span></div>
+        <div class="mk-bar"><i style="width:80%"></i></div>
+        <div class="mk-row"><div><b>Priya Shah</b><small>Maple St · Unit 2 · autopay</small></div><em class="in">+$1,450</em></div>
+        <div class="mk-row"><div><b>Jordan Lee</b><small>Maple St · Unit 1 · paid online</small></div><em class="in">+$1,325</em></div>
+        <div class="mk-row"><div><b>Sam Ortiz</b><small>Oak Ave · Up · due the 1st</small></div><span class="mk-pill due">Due</span></div>
+        <div class="mk-foot"><span class="mk-dot"></span>Receipts sent to both tenants</div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-fix" aria-labelledby="t-fix" hidden>
+      <div><h3>Repairs, without the phone tag.</h3>
+        <p>Tenants send a repair request with photos from their portal. You see what's wrong before you go, keep the conversation in one place and mark it done.</p>
+        <ul class="ticks"><li>Requests with photos</li><li>Messages about the repair in one thread</li><li>Open and done, for every unit</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><span class="mk-dot"></span><b>Repair request</b><span>Maple St · Unit 1</span></div>
+        <p class="mk-b them">The kitchen faucet keeps dripping, even when it's off all the way.</p>
+        <div class="mk-ph"><span></span><span></span></div>
+        <p class="mk-b me">Thanks Jordan. I'll come by Thursday after 4 to swap the cartridge.</p>
+        <div class="mk-btns"><i class="b">Mark done</i><i class="o">Add a note</i></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-tax" aria-labelledby="t-tax" hidden>
+      <div><h3>Tax time, already sorted.</h3>
+        <p>Snap a photo of a receipt and the expense is saved to the right property. When it's time to file, there's a report for each property ready for you or your accountant.</p>
+        <ul class="ticks"><li>Expenses from receipt photos</li><li>Income and costs per property</li><li>Tax-ready reports</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><b>Maple St · this year</b><span>Report</span></div>
+        <div class="mk-row"><div><b>Rent collected</b><small>2 units</small></div><em class="in">+$33,300</em></div>
+        <div class="mk-row"><div><b>Repairs</b><small>6 receipts</small></div><em>−$1,912</em></div>
+        <div class="mk-row"><div><b>Insurance</b><small>1 receipt</small></div><em>−$1,140</em></div>
+        <div class="mk-row"><div><b>Property tax</b><small>2 receipts</small></div><em>−$3,280</em></div>
+        <div class="mk-btns"><i class="b">Download report</i><i class="o">Add a receipt</i></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-portal" aria-labelledby="t-portal" hidden>
+      <div><h3>A portal your tenants will actually use.</h3>
+        <p>Each tenant gets their own portal. They pay rent, see their lease, send repair requests with photos and message you, all without calling.</p>
+        <ul class="ticks"><li>Pay rent or turn on autopay</li><li>Their lease, always there</li><li>Repairs and messages in one place</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><b>Hi Priya</b><span>Maple St · Unit 2</span></div>
+        <div class="mk-card"><small>Rent for next month</small><b>$1,450 · due the 1st</b><span>Autopay is on</span></div>
+        <div class="mk-row"><div><b>Your lease</b><small>Sep 1 – Aug 31</small></div><i class="o">Open</i></div>
+        <div class="mk-row"><div><b>Ask for a repair</b><small>Add photos of what's wrong</small></div><i class="b">New</i></div>
+        <div class="mk-row"><div><b>Messages</b><small>1 new from your landlord</small></div><i class="o">Open</i></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-rem" aria-labelledby="t-rem" hidden>
+      <div><h3>The reminders go out for you.</h3>
+        <p>{{NAME}} reminds tenants before rent is due and sends a receipt the moment they pay. You stop keeping track in your head.</p>
+        <ul class="ticks"><li>Rent reminders before the due date</li><li>A receipt for every payment</li><li>Works on a weak signal, and syncs later</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mk-head"><b>Sent this week</b><span>Automatic</span></div>
+        <div class="mk-row"><div><b>Rent reminder</b><small>Sam Ortiz · due in 3 days</small></div><span class="mk-pill">Sent</span></div>
+        <div class="mk-row"><div><b>Receipt · $1,450</b><small>Priya Shah · autopay</small></div><span class="mk-pill ok">Sent</span></div>
+        <div class="mk-row"><div><b>Receipt · $1,325</b><small>Jordan Lee · paid online</small></div><span class="mk-pill ok">Sent</span></div>
+        <div class="mk-foot"><span class="mk-dot"></span>Nothing for you to send</div></div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div><div class="kick">On your computer too</div><h2>The whole picture, at a glance</h2>
+      <p class="sub">Rent in and due, open repairs, leases ending soon and this month's expenses, on one screen. The same account on your phone and your computer.</p>
+      <ul class="ticks"><li>Every unit's rent status</li><li>Repairs from new to done</li><li>Leases ending in the next 60 days</li></ul></div>
+    <div class="shot wide"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>{{NAME}}</span></div><img src="/img/desk-home.webp" alt="The {{NAME}} home screen on a computer: rent collected, repairs and leases" width="1440" height="900" loading="lazy"></div></div>
+  </div>
+</div></section>
+
+<section id="landlords" class="extras"><div class="wrap">
+  <div class="center"><div class="kick">Two sides, one app</div><h2>Built for landlords and their tenants</h2>
+    <p class="sub" style="margin:0 auto">You run the rentals. Your tenants get a simple portal of their own. Everyone sees the same rent, lease and repairs.</p></div>
+  <div class="two-up">
+    <div class="aud"><div class="ico" aria-hidden="true">🏠</div><h3>For landlords</h3><p>Know which rent is in, which repairs are open and which leases end soon, from your phone.</p>
+      <ul class="ticks"><li>Properties, units, tenants and leases</li><li>Rent collected online, with autopay</li><li>Expenses from receipt photos</li><li>Tax-ready reports per property</li></ul>
+      <a class="more" href="/features">See every feature →</a></div>
+    <div class="aud ten"><div class="ico" aria-hidden="true">🔑</div><h3>For tenants</h3><p>A portal to pay rent and get things fixed, without chasing their landlord.</p>
+      <ul class="ticks"><li>Pay rent online or set up autopay</li><li>Request repairs with photos</li><li>See their lease any time</li><li>Message their landlord</li></ul>
+      <a class="more" href="/tenants">What tenants see →</a></div>
+  </div>
+</div></section>
+
+<section id="pricing" class="pricing"><div class="wrap">
+  <div class="center"><div class="kick">Pricing</div><h2>Pay for the units you have</h2><p class="draftnote">{{PRICING_NOTE}}</p></div>
+  <div class="plans three">
+    <div class="plan"><h3>{{PLAN1_NAME}}</h3><div class="amt"><b>{{PLAN1_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN1_FOR}}</p>
+      <ul><li>Up to {{PLAN1_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn out" href="{{APP_URL}}">Get started</a></div>
+    <div class="plan pop"><span class="badge">Most popular</span><h3>{{PLAN2_NAME}}</h3><div class="amt"><b>{{PLAN2_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN2_FOR}}</p>
+      <ul><li>Up to {{PLAN2_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn brand" href="{{APP_URL}}">Get started</a></div>
+    <div class="plan"><h3>{{PLAN3_NAME}}</h3><div class="amt"><b>{{PLAN3_PRICE}}</b><span>/mo</span></div><p class="tag">{{PLAN3_FOR}}</p>
+      <ul><li>Up to {{PLAN3_UNITS}} units</li><li>Rent online and autopay</li><li>Tenant portal</li><li>Expenses and tax reports</li></ul>
+      <a class="btn out" href="{{APP_URL}}">Get started</a></div>
+  </div>
+  <p class="note">Every plan has every feature. <a class="more" href="/pricing">Compare plans →</a></p>
+</div></section>
+
+<section id="start" class="trial"><div class="wrap">
+  <div class="center"><div class="kick">Getting started</div><h2>Up and running in an afternoon</h2>
+    <p class="sub">Set up once, then let {{NAME}} handle the monthly routine.</p></div>
+  <ol class="tsteps">
+    <li><b aria-hidden="true">1</b><h3>Add your properties</h3><p>Each building and its units, with addresses.</p></li>
+    <li><b aria-hidden="true">2</b><h3>Add your tenants</h3><p>Who lives where, their lease dates and the rent.</p></li>
+    <li><b aria-hidden="true">3</b><h3>Invite them to the portal</h3><p>Tenants log in to pay rent, set up autopay and ask for repairs.</p></li>
+    <li><b aria-hidden="true">4</b><h3>Let it run</h3><p>Reminders, receipts and reports happen on their own every month.</p></li>
+  </ol>
+</div></section>
+
+<section class="last"><div class="wrap"><div class="cta">
+  <div><h2>Less landlord paperwork, starting this month.</h2><p>Works on any phone, tablet or computer.</p></div>
+  <a class="btn brand" href="{{APP_URL}}">Get started</a>
+</div></div>
+  <p class="family"><a class="logo small" href="https://protrade.work/"><span class="mark"><img src="/shared/img/logo-mark.svg" alt=""></span></a>From ProApps, the makers of <a href="https://protrade.work/"><b>ProTrade</b></a>, the app for trade contractors.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo small" href="/"><span class="mark"><img src="/img/mark.svg" alt=""></span>{{NAME}}</a>
+  <a href="/features">Features</a><a href="/tenants">For tenants</a><a href="/pricing">Pricing</a><a href="mailto:support@proapps.work">Support</a>
+  <a href="https://app.protrade.work/terms.html">Terms</a><a href="https://app.protrade.work/privacy.html">Privacy</a>
+  <span class="sp"></span><a class="more-apps" href="https://proapps.work">More apps from ProApps ↗</a><span>© 2026 <a href="https://proapps.work">ProApps LLC</a></span>
+</div></footer>
+</body>
+</html>
