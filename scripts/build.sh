@@ -10,6 +10,9 @@ mkdir -p "dist/$site"
 cp -R "sites/$site/." "dist/$site/"
 cp -R shared "dist/$site/shared"
 find "dist/$site" -name .gitkeep -delete
+# Site search index (dist/<site>/search-index.json). Needs Node, which Cloudflare Pages' build image has.
+if command -v node >/dev/null 2>&1; then node scripts/search-index.mjs "dist/$site"
+else echo "Warning: Node not found, so the site search has no index"; fi
 # Add a version to the style and script links so browsers load a fresh copy after every change.
 for f in site.css site.js shared/base.css; do
   [ -f "dist/$site/$f" ] || continue
